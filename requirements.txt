@@ -1,0 +1,31 @@
+# Local AAA 3D Asset "Mixture of Experts" Generator - Requirements
+
+# Core ML/DL Framework
+torch>=2.1.0
+torchvision>=0.16.0
+torchaudio>=2.1.0
+
+# HuggingFace ecosystem
+transformers>=4.35.0
+accelerate>=0.24.0
+huggingface_hub>=0.19.0
+safetensors>=0.4.0
+
+# 3D Processing
+trimesh>=4.0.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Utilities
+tqdm>=4.66.0
+requests>=2.31.0
+
+# Optional: For better image processing
+opencv-python>=4.8.0
+
+# Optional: For mesh operations
+pyvista>=0.42.0
+
+# Windows-specific note:
+# Install PyTorch with CUDA 11.8 support using:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
